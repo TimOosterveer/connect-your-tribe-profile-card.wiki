@@ -1,1 +1,1 @@
-Het bouwen hebben wij gedaan met node js.
+Het bouwen hebben wij gedaan met node js, ik heb html, css en js gebruikt om een nieuw kaartje te maken. Ook weer
